@@ -10,19 +10,28 @@ Klavko сам перемикає розкладку, коли слово наб�
 
 ## Завантажити
 
-**Через [Homebrew](https://brew.sh):**
+| | |
+|---|---|
+| 🍎 **Mac** · macOS 14 і новіша | **[⬇︎ Завантажити для Mac](https://stepanix-license.stepsergius.workers.dev/dl/klavko/mac?from=github)** |
+| 🪟 **Windows** 10 і 11 · бета | **[⬇︎ Завантажити для Windows](https://stepanix-license.stepsergius.workers.dev/dl/klavko/windows?from=github)** · [для Windows на ARM (Snapdragon)](https://stepanix-license.stepsergius.workers.dev/dl/klavko/windows-arm64?from=github) |
+
+Кнопки завжди дають найновішу версію. Усі версії й списки змін — у **[Releases](../../releases)**: версії для Mac і для Windows мають різні номери, бо виходять окремо.
+
+### Mac
+
+Відкрийте завантажений файл `Klavko-….dmg` і перетягніть Klavko в папку «Програми». Програма підписана сертифікатом розробника (Developer ID) і нотаризована Apple, тому macOS лише раз спитає, чи відкрити програму, завантажену з інтернету. Далі Klavko оновлюється сам.
+
+Або через [Homebrew](https://brew.sh):
 
 ```bash
 brew install --cask stepsergius/klavko/klavko
 ```
 
-**Або вручну:** **[⬇︎ Остання версія](../../releases/latest)** — завантажте `Klavko-….zip`, розпакуйте й дотримуйтеся інструкції «Як встановити Klavko.txt» з архіву (англійською — «How to install Klavko.txt»).
-
-Потрібно: macOS 14 або новіша (для перекладу — macOS 15), щонайменше дві розкладки з підтримуваних мов (див. «Мови розкладок»). Програма підписана сертифікатом розробника (Developer ID) і нотаризована Apple, тому macOS лише раз спитає, чи відкрити програму, завантажену з інтернету.
+Потрібно: macOS 14 або новіша (для перекладу — macOS 15), щонайменше дві розкладки з підтримуваних мов (див. «Мови розкладок»).
 
 ### Windows (бета-версія)
 
-**[⬇︎ Klavko для Windows](../../releases?q=windows&expanded=true)** — бета-версія тієї самої програми для Windows 10 і 11. Завантажте `Klavko-…-windows-x64.exe` (більшість комп’ютерів) або `Klavko-…-windows-arm64.exe` (Windows на ARM, наприклад ноутбуки зі Snapdragon) і запустіть. Програма не підписана, тому під час першого запуску Windows SmartScreen попередить: натисніть «Докладніше» → «Однаково запустити». Далі Klavko встановиться сам і оновлюватиметься звідси.
+Запустіть завантажений файл: `Klavko-…-windows-x64.exe` підходить більшості комп’ютерів, `…-windows-arm64.exe` — для Windows на ARM, наприклад ноутбуків зі Snapdragon. Програма не підписана, тому під час першого запуску Windows SmartScreen попередить: натисніть «Докладніше» → «Однаково запустити». Далі Klavko встановиться сам і оновлюватиметься сам.
 
 Це бета-версія: якщо щось не працює або працює неправильно, напишіть, будь ласка, у Telegram-групу **[t.me/klavko](https://t.me/klavko)**.
 
