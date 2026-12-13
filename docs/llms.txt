@@ -39,6 +39,7 @@ Typed a word in the wrong layout? Klavko switches it as you type. It also fixes 
 - Spelling and grammar check
 - Voice input in one language and with translation
 - Emoji and calculations at the cursor
+- Snippets: “!” and a name put in your text
 - A layout per app, layout keys and key remapping
 - Clipboard history beyond 7 days
 - More Quick Actions: AI, YouTube, Read Aloud…

@@ -71,6 +71,7 @@ It’s a beta: if something doesn’t work or works wrong, please tell us in the
 - Your own replacements: `ty` → `thank you`, `:)` → `🙂`.
 - **The answer after “=”** (Pro): type `2+3*4=` or `Price 25*4=` and the answer appears at the cursor; Return or Tab inserts it.
 - **Emoji by name** (Pro): a space, a colon and a name (`:laugh`, `:heart`) show emoji at the cursor; after some words Klavko suggests emoji by itself.
+- **Snippets** (Pro): a signature, an address, bank details or a stock answer can be kept in Settings → Text → Snippets and put in by name: `!` at the start of a word and the name (`!sign`) show a list at the cursor, Return or Tab puts one in. The text can hold `{date}`, `{time}`, `{clipboard}` and `{cursor}`.
 
 ### Spelling and grammar check (Pro)
 - [LanguageTool](https://languagetool.org) right on your Mac (~300 MB, downloaded once): **⌃⌥G** checks the selected text, and, if you like, mistakes are underlined while you type, also in Obsidian and Google Docs.
