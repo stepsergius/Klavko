@@ -80,7 +80,7 @@ It’s a beta: if something doesn’t work or works wrong, please tell us in the
 ### Voice input
 - Press **fn (🌐)**, speak in the languages chosen in Settings (“I speak”: Ukrainian, English, German and more), press it again or Return — the text appears at the cursor. Esc cancels.
 - A panel with a live wave shows what you say while you speak.
-- Speech is recognized by the NVIDIA Parakeet Ultra model right on your Mac — with punctuation and automatic language detection. The model (~600 MB) is downloaded once; until then the built-in macOS recognition is used. Languages not chosen in “I speak” are never inserted. Turkish, Hebrew and Arabic are recognized by macOS.
+- Speech is recognized by the NVIDIA Parakeet Ultra model right on your Mac — with punctuation and automatic language detection. The model (~600 MB) is downloaded once; until then the built-in macOS recognition is used. In Settings → Voice you can choose Parakeet UK instead, trained further on Ukrainian (Ukrainian and English only), and a separate model for each language with its own hotkey. Languages not chosen in “I speak” are never inserted. Turkish, Hebrew and Arabic are recognized by macOS.
 - **One language** (Pro): each language can get a key of its own (for example, right ⌘ for Ukrainian, right ⌥ for English). Klavko then listens for that language only, so English spoken with an accent isn’t written in Cyrillic. For this input you can choose the [Cohere Transcribe](https://huggingface.co/CohereLabs/cohere-transcribe-03-2026) model (~2.9 GB): it recognizes English better but knows only 14 languages, without Ukrainian or Russian.
 - **Google AI (optional):** in the voice settings you can choose “Google AI” and paste your own key from [aistudio.google.com](https://aistudio.google.com/apikey). The recording is then sent to Google when you finish and any language is recognized; the “smart” mode removes fillers and self-corrections. The key is kept in the Keychain. If Google can’t be reached, your Mac recognizes the text.
 - **With translation** (Pro): **fn + ⌃** — speak in one language, and the translated text is inserted (the macOS translator, offline).
@@ -94,7 +94,7 @@ It’s a beta: if something doesn’t work or works wrong, please tell us in the
 - Select text anywhere and press **⌘** twice — the translation appears in a panel: Return replaces the selection, ⌘C copies.
 - Text in your language goes into the chosen one, text in any other language into yours. The default pair (Ukrainian ↔ English at first) is set in Settings, and the languages can be changed right in the panel — the text is translated again at once.
 - Translation languages: Ukrainian, English, German, French, Spanish, Italian, Portuguese, Polish, Turkish, Hebrew, Arabic and more.
-- The macOS translator does the work on your Mac; the languages are downloaded once.
+- The macOS translator does the work on your Mac; the languages are downloaded once. The fast one answers almost at once; **More Accurate** translates the same text again with the full one (macOS 26.4 or later).
 
 ### Text from the screen
 - Press **⌃Q** and select an area of the screen — Klavko reads the text in it (even in a picture or where it can’t be selected) and translates it with your language pair.
@@ -154,7 +154,7 @@ If Klavko helps you, you can also [thank the author](https://send.monobank.ua/ja
 
 ## Credits
 
-- Voice input: the [NVIDIA Parakeet](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) model (CC-BY-4.0), Parakeet Ultra version, in Core ML format via [FluidAudio](https://github.com/FluidInference/FluidAudio) (Apache-2.0).
+- Voice input: the [NVIDIA Parakeet](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) model (CC-BY-4.0), Parakeet Ultra version, in Core ML format via [FluidAudio](https://github.com/FluidInference/FluidAudio) (Apache-2.0). [Parakeet UK](https://huggingface.co/ihnatov-yuri/parakeet-tdt-0.6b-v3-uk): Yuri Ihnatov (https://ihnatov.nl), fine-tuned from NVIDIA Parakeet TDT 0.6B v3 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Klavko uses its files unchanged.
 - Voice input in one language (optional): the [Cohere Transcribe](https://huggingface.co/CohereLabs/cohere-transcribe-03-2026) model (Apache-2.0) (int8 ONNX export by k2-fsa), run by [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) (Apache-2.0) with [ONNX Runtime](https://github.com/microsoft/onnxruntime) (MIT).
 - Translation, spell checking and fallback speech recognition — built-in macOS features.
 - Some of the sounds (Bubble Pop, Click, Pen Click and others): [Pixabay](https://pixabay.com/sound-effects/), under the [Pixabay Content License](https://pixabay.com/service/license-summary/).
