@@ -2,7 +2,7 @@
 
 [🇺🇦 Українська](README.uk.md) · 🇬🇧 **English**
 
-A typing assistant for Mac (and, in beta, Windows) — in Ukrainian, English and 11 more languages. The basics are free; more features come with Klavko Pro.
+A typing assistant for Mac and Windows — in Ukrainian, English and 11 more languages. The basics are free; more features come with Klavko Pro.
 
 Klavko switches the keyboard layout by itself when a word was typed in the wrong one (`ghbdsn` → `привіт`), fixes obvious typos and tidies up your text. It also has voice input, translation of selected text, text recognition from the screen and a clipboard history. Everything runs on your Mac: no accounts or online services, and nothing you type is sent anywhere.
 
@@ -13,7 +13,7 @@ Klavko switches the keyboard layout by itself when a word was typed in the wrong
 | | |
 |---|---|
 | 🍎 **Mac** · macOS 14 or later | **[⬇︎ Download for Mac](https://stepanix-license.stepsergius.workers.dev/dl/klavko/mac?from=github)** |
-| 🪟 **Windows** 10 and 11 · beta | **[⬇︎ Download for Windows](https://stepanix-license.stepsergius.workers.dev/dl/klavko/windows?from=github)** · [for Windows on ARM (Snapdragon)](https://stepanix-license.stepsergius.workers.dev/dl/klavko/windows-arm64?from=github) |
+| 🪟 **Windows** 10 and 11 | **[⬇︎ Download for Windows](https://stepanix-license.stepsergius.workers.dev/dl/klavko/windows?from=github)** · [for Windows on ARM (Snapdragon)](https://stepanix-license.stepsergius.workers.dev/dl/klavko/windows-arm64?from=github) |
 
 The buttons always give the newest version. Every version and its changes are in **[Releases](../../releases)**: the Mac and Windows versions have different numbers because they come out separately.
 
@@ -29,11 +29,11 @@ brew install --cask stepsergius/klavko/klavko
 
 Requirements: macOS 14 or later (translation needs macOS 15), at least two keyboard layouts of the supported languages (see “Layout languages”).
 
-### Windows (beta)
+### Windows
 
 Run the downloaded file: `Klavko-…-windows-x64.exe` suits most computers, `…-windows-arm64.exe` is for Windows on ARM, e.g. Snapdragon laptops. The app isn’t signed, so Windows SmartScreen warns on the first launch: click “More info” → “Run anyway”. Klavko then installs itself and updates by itself.
 
-It’s a beta: if something doesn’t work or works wrong, please tell us in the Telegram group **[t.me/klavko](https://t.me/klavko)**.
+If something doesn’t work or works wrong, please tell us in the Telegram group **[t.me/klavko](https://t.me/klavko)**.
 
 ## Features
 

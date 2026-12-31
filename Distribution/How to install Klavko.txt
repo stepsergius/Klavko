@@ -9,9 +9,9 @@ at the cursor. Everything runs on your Mac: what you type and dictate is
 never sent anywhere.
 
 The basics are free with no time limit. Klavko Pro adds more (those
-features are marked “Pro” below): $9.99 once, for two computers. Everyone
-who installs Klavko before January 1, 2027 gets Pro free for good, with
-no key.
+features are marked “Pro” below): $9.99 once, for two computers. For the
+first 14 days all Pro features work. Whoever installed Klavko before
+January 1, 2027 has Pro free for good, with no key.
 
 
 REQUIREMENTS

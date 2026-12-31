@@ -2,7 +2,7 @@
 
 🇺🇦 **Українська** · [🇬🇧 English](README.md)
 
-Помічник для набору тексту на Mac (і, у бета-версії, на Windows) — українською, англійською та ще 11 мовами. Основне — безкоштовно, більше функцій — у Klavko Pro.
+Помічник для набору тексту на Mac і Windows — українською, англійською та ще 11 мовами. Основне — безкоштовно, більше функцій — у Klavko Pro.
 
 Klavko сам перемикає розкладку, коли слово набрано не тією мовою (`ghbdsn` → `привіт`), виправляє очевидні помилки й оформлює текст. А ще в ньому є голосовий ввід, переклад виділеного тексту та історія буфера обміну. Усе працює на вашому Mac: без облікових записів і онлайн-сервісів, а набраний текст нікуди не надсилається.
 
@@ -13,7 +13,7 @@ Klavko сам перемикає розкладку, коли слово наб�
 | | |
 |---|---|
 | 🍎 **Mac** · macOS 14 і новіша | **[⬇︎ Завантажити для Mac](https://stepanix-license.stepsergius.workers.dev/dl/klavko/mac?from=github)** |
-| 🪟 **Windows** 10 і 11 · бета | **[⬇︎ Завантажити для Windows](https://stepanix-license.stepsergius.workers.dev/dl/klavko/windows?from=github)** · [для Windows на ARM (Snapdragon)](https://stepanix-license.stepsergius.workers.dev/dl/klavko/windows-arm64?from=github) |
+| 🪟 **Windows** 10 і 11 | **[⬇︎ Завантажити для Windows](https://stepanix-license.stepsergius.workers.dev/dl/klavko/windows?from=github)** · [для Windows на ARM (Snapdragon)](https://stepanix-license.stepsergius.workers.dev/dl/klavko/windows-arm64?from=github) |
 
 Кнопки завжди дають найновішу версію. Усі версії й списки змін — у **[Releases](../../releases)**: версії для Mac і для Windows мають різні номери, бо виходять окремо.
 
@@ -29,11 +29,11 @@ brew install --cask stepsergius/klavko/klavko
 
 Потрібно: macOS 14 або новіша (для перекладу — macOS 15), щонайменше дві розкладки з підтримуваних мов (див. «Мови розкладок»).
 
-### Windows (бета-версія)
+### Windows
 
 Запустіть завантажений файл: `Klavko-…-windows-x64.exe` підходить більшості комп’ютерів, `…-windows-arm64.exe` — для Windows на ARM, наприклад ноутбуків зі Snapdragon. Програма не підписана, тому під час першого запуску Windows SmartScreen попередить: натисніть «Докладніше» → «Однаково запустити». Далі Klavko встановиться сам і оновлюватиметься сам.
 
-Це бета-версія: якщо щось не працює або працює неправильно, напишіть, будь ласка, у Telegram-групу **[t.me/klavko](https://t.me/klavko)**.
+Якщо щось не працює або працює неправильно, напишіть, будь ласка, у Telegram-групу **[t.me/klavko](https://t.me/klavko)**.
 
 ## Можливості
 
